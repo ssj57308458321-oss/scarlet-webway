@@ -1,0 +1,23 @@
+# 运行产物
+输出/
+工具/venv/
+工具/python/
+__pycache__/
+*.pyc
+*.log
+*.probe
+
+# 本机配置与登录态（不要提交）
+sites.json
+cookies_*.json
+proxy.json
+proxy_state.lock
+timing.json
+*.tsv
+edge_patch_profile/
+edge_profile_copy/
+
+# 备份与临时
+*.bak
+*.bak_*
+_旧版_*/

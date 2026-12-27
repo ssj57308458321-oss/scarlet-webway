@@ -1,0 +1,7 @@
+[
+  {"name": "VNDB", "search_url": "https://vndb.org/v?q={q}&sq=all", "need_login": false, "sec": 4.4, "on": true},
+  {"name": "Bangumi 番组计划", "search_url": "https://bgm.tv/subject_search/{q}?cat=4", "need_login": false, "proxy": true, "note": "中文名参照，需加速器", "sec": 7.2, "on": true},
+  {"name": "Steam 商店", "search_url": "https://store.steampowered.com/search/?term={q}", "need_login": false, "proxy": true, "note": "官方发行/官中综合", "sec": 4.6, "on": true},
+  {"name": "DLsite", "search_url": "https://www.dlsite.com/maniax/fsr/=/keyword={q}/", "need_login": false, "proxy": true, "note": "日本同人综合", "sec": 1.4, "on": true},
+  {"name": "itch.io", "search_url": "https://itch.io/search?q={q}", "need_login": false, "proxy": true, "note": "独立/同人综合", "sec": 2.4, "on": true}
+]
